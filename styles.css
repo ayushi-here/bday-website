@@ -1,0 +1,78 @@
+body{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    background: linear-gradient(#a8dadc, #457b9d);
+    color: #f1faee;
+}
+#dp{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #457b9d;
+}
+h1, h2, h3, h4{
+    text-shadow: 0px 0px 1px black;
+}
+#bday-wish {
+    background: #457b9d;
+    padding : 4px 8px;
+    border-radius: 5px;
+    margin: 10px 0px;
+}
+#bday-date {
+    margin: 0;
+    background: #457B9D;
+    padding : 4px 8px;
+    border-radius: 5px;
+}
+#header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gift-section{
+    margin-top: 100px;
+}
+
+.gift-title{
+    margin-bottom: 0;
+}
+
+.gift-hint{
+    margin-top: 0;
+}
+
+.gift-img{
+    background-image: url(images/gift.webp);
+    background-size: cover;
+    border: 6px solid #f1faee;
+    border-radius: 10px;
+    width: 400px;
+    height: 400px;
+    margin: 15px auto;
+}
+
+#happy-img:hover{
+    background-image: url("images/friends-friends-tv-gif.mp4");
+}
+
+#reaction-img:hover{
+    background-image: url("images/reactions.gif");
+}
+
+#smart-img:hover{
+    background-image: url("images/smart.gif");
+}
+
+#badass-img:hover{
+    background-image: url("images/badass.mp4");
+}
+
+#cheers-img{
+    height: 200px;
+}
+
+#cheers-img:hover{
+    background-image: url("images/cheers.gif");
+}
